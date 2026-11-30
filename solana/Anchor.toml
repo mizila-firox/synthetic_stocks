@@ -1,0 +1,37 @@
+[toolchain]
+channel = "1.75.0"
+
+[features]
+seeds = true
+skip-lint = false
+
+[programs.localnet]
+stock_registry = "StkReg1111111111111111111111111111111111111"
+synth_factory = "SynFac1111111111111111111111111111111111111"
+collateral_vault = "ColVlt1111111111111111111111111111111111111"
+price_oracle = "PrcOrc1111111111111111111111111111111111111"
+liquidation_engine = "LiqEng1111111111111111111111111111111111111"
+
+[programs.devnet]
+stock_registry = "StkReg1111111111111111111111111111111111111"
+synth_factory = "SynFac1111111111111111111111111111111111111"
+collateral_vault = "ColVlt1111111111111111111111111111111111111"
+price_oracle = "PrcOrc1111111111111111111111111111111111111"
+liquidation_engine = "LiqEng1111111111111111111111111111111111111"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+deploy = "anchor deploy"
+
+[test]
+startup_wait = 10000
+
+[test.validator]
+url = "https://api.devnet.solana.com"

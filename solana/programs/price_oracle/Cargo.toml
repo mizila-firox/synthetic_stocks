@@ -1,0 +1,20 @@
+[package]
+name = "price_oracle"
+version = "0.1.0"
+description = "Solana program for price oracle integration with Pyth"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "price_oracle"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.29.0"
+pyth-solana-receiver-sdk = "0.3.0"

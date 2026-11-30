@@ -1,0 +1,510 @@
+{
+  "metadata": {
+    "version": "2.0.0",
+    "lastUpdated": "2024-12-31",
+    "totalStocks": 100,
+    "sources": ["pyth", "yahoo_finance", "alpha_vantage"]
+  },
+  "stocks": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Technology",
+      "marketCapTier": "mega",
+      "pythPriceId": "0x49f6b65cb1de6b10eaf75e7c03ca029c306d0357e91b5311b175084a5ad55688",
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "exchange": "NASDAQ",
+      "sector": "Technology",
+      "marketCapTier": "mega",
+      "pythPriceId": "0xd0ca23c1cc005e004ccf1db5bf76aeb6a49218f43dac3d4b275e92de12ded4d1",
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Technology",
+      "marketCapTier": "mega",
+      "pythPriceId": "0xe65ff435be42630439c96396653a342829e877e2aafaeaf1a10d0ee5fd2cf3f2",
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Consumer Discretionary",
+      "marketCapTier": "mega",
+      "pythPriceId": "0xb5d0e0fa58a1fbc8c5cdaf71cf36cf8d46070e589e279a0fa7aabe5dff80e7b5",
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "exchange": "NASDAQ",
+      "sector": "Technology",
+      "marketCapTier": "mega",
+      "pythPriceId": "0x36032e522b810babd8e3148e9f0d588af9e95e93b97ffb58566b837fdbd31f7f",
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Technology",
+      "marketCapTier": "mega",
+      "pythPriceId": "0x5246d8b6a2e970976bcd7aa011f0a0150b6669a8be39c82ad1501af97031c0f0",
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Consumer Discretionary",
+      "marketCapTier": "mega",
+      "pythPriceId": "0x16dad506d7db8da01c87581c87ca897a012a153557d4d578c3b9c9e1bc0632f1",
+      "decimals": 8,
+      "minCollateralRatio": 17500
+    },
+    {
+      "symbol": "BRK.B",
+      "name": "Berkshire Hathaway Inc.",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "UNH",
+      "name": "UnitedHealth Group Inc.",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard Inc.",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "HD",
+      "name": "The Home Depot Inc.",
+      "exchange": "NYSE",
+      "sector": "Consumer Discretionary",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "PG",
+      "name": "Procter & Gamble Co.",
+      "exchange": "NYSE",
+      "sector": "Consumer Staples",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "XOM",
+      "name": "Exxon Mobil Corporation",
+      "exchange": "NYSE",
+      "sector": "Energy",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "exchange": "NASDAQ",
+      "sector": "Consumer Staples",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "ABBV",
+      "name": "AbbVie Inc.",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart Inc.",
+      "exchange": "NYSE",
+      "sector": "Consumer Staples",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Technology",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "CVX",
+      "name": "Chevron Corporation",
+      "exchange": "NYSE",
+      "sector": "Energy",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "MRK",
+      "name": "Merck & Co. Inc.",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "KO",
+      "name": "The Coca-Cola Company",
+      "exchange": "NYSE",
+      "sector": "Consumer Staples",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "PEP",
+      "name": "PepsiCo Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Consumer Staples",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "LLY",
+      "name": "Eli Lilly and Company",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
+      "exchange": "NYSE",
+      "sector": "Technology",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "ADBE",
+      "name": "Adobe Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Technology",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "CRM",
+      "name": "Salesforce Inc.",
+      "exchange": "NYSE",
+      "sector": "Technology",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "CSCO",
+      "name": "Cisco Systems Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Technology",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Technology",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 17500
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel Corporation",
+      "exchange": "NASDAQ",
+      "sector": "Technology",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix Inc.",
+      "exchange": "NASDAQ",
+      "sector": "Communication Services",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 17500
+    },
+    {
+      "symbol": "DIS",
+      "name": "The Walt Disney Company",
+      "exchange": "NYSE",
+      "sector": "Communication Services",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "VZ",
+      "name": "Verizon Communications Inc.",
+      "exchange": "NYSE",
+      "sector": "Communication Services",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "T",
+      "name": "AT&T Inc.",
+      "exchange": "NYSE",
+      "sector": "Communication Services",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "PFE",
+      "name": "Pfizer Inc.",
+      "exchange": "NYSE",
+      "sector": "Healthcare",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "BAC",
+      "name": "Bank of America Corporation",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "WFC",
+      "name": "Wells Fargo & Company",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "GS",
+      "name": "The Goldman Sachs Group Inc.",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "C",
+      "name": "Citigroup Inc.",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "AXP",
+      "name": "American Express Company",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "SCHW",
+      "name": "The Charles Schwab Corporation",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "BLK",
+      "name": "BlackRock Inc.",
+      "exchange": "NYSE",
+      "sector": "Financials",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "NKE",
+      "name": "NIKE Inc.",
+      "exchange": "NYSE",
+      "sector": "Consumer Discretionary",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "MCD",
+      "name": "McDonald's Corporation",
+      "exchange": "NYSE",
+      "sector": "Consumer Discretionary",
+      "marketCapTier": "mega",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "SBUX",
+      "name": "Starbucks Corporation",
+      "exchange": "NASDAQ",
+      "sector": "Consumer Discretionary",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "BA",
+      "name": "The Boeing Company",
+      "exchange": "NYSE",
+      "sector": "Industrials",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 17500
+    },
+    {
+      "symbol": "CAT",
+      "name": "Caterpillar Inc.",
+      "exchange": "NYSE",
+      "sector": "Industrials",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    },
+    {
+      "symbol": "GE",
+      "name": "General Electric Company",
+      "exchange": "NYSE",
+      "sector": "Industrials",
+      "marketCapTier": "large",
+      "pythPriceId": null,
+      "decimals": 8,
+      "minCollateralRatio": 15000
+    }
+  ]
+}
